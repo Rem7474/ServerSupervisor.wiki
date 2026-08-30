@@ -1,3 +1,5 @@
+# ServerSupervisor
+
 Système de supervision d'infrastructure : monitoring de VMs, conteneurs Docker, mises à jour
 APT, services systemd, tâches planifiées, suivi des releases GitHub, supervision Proxmox VE
 via API et monitoring synthétique (sondes uptime, certificats SSL, intégration Nginx Proxy
