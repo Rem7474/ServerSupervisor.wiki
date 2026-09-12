@@ -31,6 +31,10 @@
 
 *   [Host-Discovery](Host-Discovery)
 
+**Interface**
+
+*   [Internationalization](Internationalization)
+
 ***
 
 [README](https://github.com/Rem7474/ServerSupervisor/blob/main/README.md)
