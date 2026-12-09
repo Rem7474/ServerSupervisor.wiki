@@ -21,11 +21,14 @@
 
 *   [Alerting](Alerting)
 *   [Monitoring](Monitoring)
+*   [Prometheus-Metrics](Prometheus-Metrics)
 *   [Notifications](Notifications)
 
 **Compte & Sécurité**
 
+*   [API](API)
 *   [Two-Factor-Authentication](Two-Factor-Authentication)
+*   [SSO-OIDC](SSO-OIDC)
 
 **Hôtes**
 
