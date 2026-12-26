@@ -22,12 +22,14 @@ et la référence API, voir le
 | [Restic-Example-Nextcloud-AIO](Restic-Example-Nextcloud-AIO) / [Restic-Example-Immich](Restic-Example-Immich) | Recettes resticprofile complètes pour deux apps auto-hébergées courantes |
 | [Alerting](Alerting) | Moteur d'alertes : seuils, hystérésis, incidents, ack/escalade, corrélation, maintenance, modèles |
 | [Monitoring](Monitoring) | Sondes uptime HTTP/TCP/ICMP et certificats SSL/TLS |
+| [Logs](Logs) | Logs centralisés (journald, conteneurs Docker), VictoriaLogs, règles de détection |
 | [Prometheus-Metrics](Prometheus-Metrics) | Endpoint `/metrics` d'auto-observabilité du serveur (Prometheus) |
 | [Notifications](Notifications) | Centre de notifications in-app et Web Push (VAPID) |
 | [API](API) | Clés API personnelles (portées, routes refusées) et spécification OpenAPI |
 | [Two-Factor-Authentication](Two-Factor-Authentication) | TOTP et clés de sécurité/passkeys (WebAuthn) |
 | [SSO-OIDC](SSO-OIDC) | Connexion unique OpenID Connect (client, groupes → rôles, rattachement des comptes) |
 | [Host-Discovery](Host-Discovery) | Scan de sous-réseau et ajout en masse |
+| [Exposure](Exposure) | Ports en écoute, Docker/SSH exposés, constats et acquittement |
 | [Custom-Tasks-Examples](Custom-Tasks-Examples) | Exemples de `tasks.yaml` prêts à copier |
 | [Internationalization](Internationalization) | Langues de l'interface, choix de la langue, ajout d'une traduction |
 

@@ -4,6 +4,7 @@
 
 *   [Proxmox](Proxmox)
 *   [NPM](NPM)
+*   [Inventory-and-Claude](Inventory-and-Claude)
 *   [Git-Webhooks-and-Releases](Git-Webhooks-and-Releases)
 
 **Automatisation**
@@ -22,6 +23,7 @@
 *   [Alerting](Alerting)
 *   [Monitoring](Monitoring)
 *   [Prometheus-Metrics](Prometheus-Metrics)
+*   [Logs](Logs)
 *   [Notifications](Notifications)
 
 **Compte & Sécurité**
@@ -33,6 +35,7 @@
 **Hôtes**
 
 *   [Host-Discovery](Host-Discovery)
+*   [Exposure](Exposure)
 
 **Interface**
 
